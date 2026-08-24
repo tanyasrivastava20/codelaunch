@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROBOTEX // Autonomous Systems</title>
+    <meta
+      name="description"
+      content="Robotics and automation landing page with a coding, futuristic tech aesthetic."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+    <div class="bg-grid"></div>
+
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">
+          <span class="brand-core"></span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ROBOTEX</span>
+          <span class="brand-tag">autonomous systems</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#performance">Performance</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="btn btn-ghost">Launch Demo</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">[ robotics • ai • automation ]</p>
+          <h1>
+            Build the next
+            <span class="gradient-text">generation</span>
+            of intelligent machines.
+          </h1>
+          <p class="lede">
+            We engineer adaptive robotic platforms with embedded intelligence,
+            real-time perception, and production-grade control stacks built for
+            factory floors, labs, and beyond.
+          </p>
+
+          <div class="cta-row">
+            <button class="btn btn-primary">Deploy Systems</button>
+            <button class="btn btn-secondary">View Stack</button>
+          </div>
+
+          <div class="stat-row" id="performance">
+            <div class="stat-item">
+              <strong data-target="92">0</strong>
+              <span>Avg. uptime</span>
+            </div>
+            <div class="stat-item">
+              <strong data-target="4.8">0</strong>
+              <span>ms latency</span>
+            </div>
+            <div class="stat-item">
+              <strong data-target="128">0</strong>
+              <span>Robots deployed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Robotics dashboard illustration">
+          <div class="terminal-panel">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">robotic_core.py</span>
+            </div>
+            <div class="code-block">
+              <pre><code><span class="token comment"># initialize autonomous control loop</span>
+<span class="token keyword">class</span> <span class="token class-name">MotionPlanner</span>:
+    <span class="token keyword">def</span> <span class="token function">__init__</span>(self):
+        self.path = <span class="token function">generate_map</span>()
+        self.vision = <span class="token function">load_model</span>(<span class="token string">"perception-v8"</span>)
+
+    <span class="token keyword">def</span> <span class="token function">update</span>(self, sensor_data):
+        pose = <span class="token function">estimate_pose</span>(sensor_data)
+        route = <span class="token function">optimize_route</span>(pose, self.path)
+        <span class="token keyword">return</span> route
+
+<span class="token function">run</span>(MotionPlanner())</code></pre>
+            </div>
+          </div>
+
+          <div class="orbital-card card-one">
+            <span class="pill online">online</span>
+            <p>fault detection</p>
+            <strong>0.023s</strong>
+          </div>
+
+          <div class="orbital-card card-two">
+            <span class="mini-label">control loop</span>
+            <div class="signal-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip" id="platform">
+        <div class="feature-item">
+          <span class="feature-icon">01</span>
+          <div>
+            <h3>Vision Pipelines</h3>
+            <p>Real-time perception and scene understanding.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">02</span>
+          <div>
+            <h3>Precision Navigation</h3>
+            <p>Adaptive planning for dynamic environments.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">03</span>
+          <div>
+            <h3>Edge Intelligence</h3>
+            <p>Low-latency inference on the hardware edge.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="solutions" id="solutions">
+        <div class="section-heading">
+          <p class="eyebrow">[ system architecture ]</p>
+          <h2>Autonomous software for high-precision work.</h2>
+        </div>
+
+        <div class="solution-grid">
+          <article class="solution-card large-card">
+            <div class="card-topline">
+              <span class="chip">robotic devkit</span>
+              <span class="chip chip-alt">C++ / Python / ROS</span>
+            </div>
+            <h3>Unified control infrastructure</h3>
+            <p>
+              Build robust robot fleets with synchronized task orchestration,
+              simulation tooling, and deterministic safety layers.
+            </p>
+            <ul>
+              <li>Path planning and SLAM integration</li>
+              <li>Real-time telemetry and diagnostics</li>
+              <li>Failure recovery and safe-stop logic</li>
+            </ul>
+          </article>
+
+          <article class="solution-card">
+            <div class="icon-box">AI</div>
+            <h3>Perception Stack</h3>
+            <p>Computer vision models trained for real-world object detection.</p>
+          </article>
+
+          <article class="solution-card">
+            <div class="icon-box">OS</div>
+            <h3>Embedded Runtime</h3>
+            <p>Deterministic control computed on optimized edge hardware.</p>
+          </article>
+
+          <article class="solution-card">
+            <div class="icon-box">ML</div>
+            <h3>Adaptation Engine</h3>
+            <p>Continuous learning loops tuned for throughput and reliability.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="metrics-panel">
+        <div class="metrics-copy">
+          <p class="eyebrow">[ deployment metrics ]</p>
+          <h2>Engineered for industrial speed and safety.</h2>
+        </div>
+
+        <div class="metric-columns">
+          <div class="metric-box">
+            <span>Accuracy</span>
+            <strong>99.4%</strong>
+            <small>object recognition</small>
+          </div>
+          <div class="metric-box">
+            <span>Cycle time</span>
+            <strong>1.2s</strong>
+            <small>per targeted task</small>
+          </div>
+          <div class="metric-box">
+            <span>Energy use</span>
+            <strong>18%</strong>
+            <small>lower than legacy stack</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <p class="eyebrow">[ get started ]</p>
+        <h3>Autonomy starts with code.</h3>
+      </div>
+      <button class="btn btn-primary">Book a Strategy Call</button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
